@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Charity Donation</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f7f7f7;
+        color: #333;
+    }
+    header {
+        background: linear-gradient(to right, #ff6b6b, #ff9472);
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+    }
+    header h1 {
+        margin: 0;
+        font-size: 2.5rem;
+    }
+    header p {
+        font-size: 1.1rem;
+    }
+    nav {
+        background: #fff;
+        padding: 10px 20px;
+        text-align: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: #ff6b6b;
+        font-weight: bold;
+    }
+    .hero {
+        background: url('https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+        color: white;
+        padding: 100px 20px;
+        text-align: center;
+    }
+    .hero h2 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+    }
+    .hero p {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+    }
+    .hero a {
+        background: #ff6b6b;
+        color: white;
+        padding: 12px 25px;
+        text-decoration: none;
+        border-radius: 5px;
+        font-size: 1rem;
+    }
+    .container {
+        padding: 50px 20px;
+        max-width: 1200px;
+        margin: auto;
+    }
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+    .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+    .card h3 {
+        margin: 15px 0 10px;
+        color: #ff6b6b;
+    }
+    .card p {
+        font-size: 0.95rem;
+    }
+    footer {
+        background: #ff6b6b;
+        color: white;
+        text-align: center;
+        padding: 15px 0;
+        margin-top: 30px;
+    }
+    @media (max-width: 600px) {
+        .hero h2 {
+            font-size: 1.8rem;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Help the Needy</h1>
+    <p>Together, we can make a difference</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#donate">Donate</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Be the reason someone smiles today</h2>
+    <p>Your small help can make a big impact in someone's life</p>
+    <a href="#donate">Donate Now</a>
+</section>
+
+<div class="container" id="about">
+    <h2 style="text-align:center; color:#ff6b6b;">Our Mission</h2>
+    <p style="text-align:center; max-width:700px; margin:auto; margin-bottom:40px;">
+        We aim to support underprivileged communities by providing education, food, shelter, and healthcare. Every contribution brings us closer to a better world.
+    </p>
+    <div class="cards" id="projects">
+        <div class="card">
+            <img src="education.jpeg" alt="Education">
+            <h3>Education for All</h3>
+            <p>Providing books, uniforms, and tuition to children in need.</p>
+        </div>
+        <div class="card">
+            <img src="food.jpg" alt="Food">
+            <h3>Food Distribution</h3>
+            <p>Serving healthy meals to families facing hunger.</p>
+        </div>
+        <div class="card">
+            <img src="house.jpeg" alt="Shelter">
+            <h3>Safe Shelter</h3>
+            <p>Building safe and secure homes for the homeless.</p>
+        </div>
+    </div>
+</div>
+
+<section class="container" id="donate" style="text-align:center;">
+    <h2 style="color:#ff6b6b;">Make a Donation</h2>
+    <p style="max-width:600px; margin:auto; margin-bottom:30px;">
+        100% of your donation goes directly to our charitable projects. Together, we can bring hope and change lives.
+    </p>
+    <a href="#" style="background:#ff6b6b; color:white; padding:12px 25px; text-decoration:none; border-radius:5px;">Donate Now</a>
+</section>
+
+<footer id="contact">
+    <p>© 2025 Charity Organization | Contact: info@charity.org</p>
+</footer>
+
+</body>
+</html>
